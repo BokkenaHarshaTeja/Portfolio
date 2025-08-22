@@ -11,6 +11,7 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
     overflow-x: hidden;
+    font-size: 1rem;
 }
 .hamburger {
     display: none;
@@ -114,8 +115,8 @@ body {
     margin-bottom: 2rem;
 }
 .profile-photo img {
-    width: 300px;
-    height: 300px;
+    width: 20rem;
+    height: 20rem;
     border-radius: 20%;
     border: 1px solid #ffffff;
     object-fit: cover;
@@ -149,15 +150,15 @@ body {
 }
 .download-resume {
     display: inline-block;
-    margin-top: 20px;
-    padding: 14px 36px;
+    margin-top: 1.4rem;
+    padding: 0.8rem 2rem;
     background: transparent;
     color: #00e5ff;
     font-weight: 600;
     font-size: 1rem;
     text-decoration: none;
     border: 2px solid #00e5ff;
-    border-radius: 20px;
+    border-radius: 1.3rem;
     position: relative;
     z-index: 2;
     overflow: hidden;
@@ -240,7 +241,7 @@ body {
 }
 .about-section {
     text-align: center;
-    padding: 40px 0;
+    padding: 2.5rem 0;
     background: radial-gradient(ellipse at center, #0f2027 0%, #1a1a2e 100%);
 
 }
@@ -249,10 +250,10 @@ body {
     margin: 0 auto;
     padding: 2rem;
     background: linear-gradient(to bottom right, rgba(0, 229, 255, 0.1), rgba(0, 123, 255, 0.1));
-    border-radius: 20px;
+    border-radius: 1.3rem;
     overflow: hidden;
     color: #e0f7fa;
-    box-shadow: 0 12px 30px rgba(0, 255, 255, 0.08), inset 0 0 8px rgba(0, 229, 255, 0.04);
+    box-shadow: 0 0.7rem 1.9rem rgba(0, 255, 255, 0.08), inset 0 0 8px rgba(0, 229, 255, 0.04);
     border: 1px solid rgba(0, 229, 255, 0.15);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -262,7 +263,7 @@ body {
 }
 .skills-container {
     background: radial-gradient(ellipse at center, #0f2027 0%, #1a1a2e 100%);
-    padding: 40px 20px;
+    padding: 2.8rem 1.3rem;
     text-align: center;
     position: relative;
     overflow: hidden;
@@ -277,8 +278,8 @@ body {
 .skills-item {
     background: rgba(255, 255, 255, 0.04);
     padding: 1.8rem 1.5rem;
-    border-radius: 20px;
-    width: 300px;
+    border-radius: 1.3rem;
+    width: 20.4rem;
     box-shadow: 0 10px 25px rgba(0, 255, 255, 0.06);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     position: relative;
@@ -313,14 +314,14 @@ body {
     }
 } 
 .certification-container {
-    padding: 70px 30px;
+    padding: 4.6rem 1.9rem;
     background: radial-gradient(ellipse at center, #0f2027 0%, #1a1a2e 100%);
 }
 .certification-container h2 {
     text-align: center;
     font-size: 2.6rem;
     color: #00e5ff;
-    margin-bottom: 50px;
+    margin-bottom: 3.1rem;
     letter-spacing: 1px;
     text-transform: uppercase;
     position: relative;
@@ -330,7 +331,7 @@ body {
   display: none;
   position: fixed;
   z-index: 9999;
-  padding: 60px 20px;
+  padding: 3.8rem 1.3rem;
   top: 0;
   left: 0;
   width: 100%;
@@ -342,17 +343,17 @@ body {
   position: relative;
   background-color: #1e1e2f; 
   margin: auto;
-  padding: 20px;
-  max-width: 1000px;
-  border-radius: 10px;
+  padding: 1.3rem;
+  max-width: 60rem;
+  border-radius: 0.7rem;
   box-shadow: 0 0 15px rgba(0,0,0,0.3);
   color: #f1f1f1;
 }
 .modal-close {
   position: absolute;
-  top: 10px;
-  right: 25px;
-  font-size: 30px;
+  top: 0.7rem;
+  right: 1.4rem;
+  font-size: 2rem;
   font-weight: bold;
   color: #ccc;
   cursor: pointer;
@@ -364,32 +365,32 @@ body {
 .modal-body {
   display: flex;
   flex-direction: row;
-  gap: 30px;
+  gap: 1.7rem;
   align-items: flex-start;
   flex-wrap: wrap;
-}
+}   
 .modal-img {
   flex: 1 1 45%; 
-  max-width: 400px; 
+  max-width: 45%; 
   height: auto;
   object-fit: contain;
-  border-radius: 6px;
+  border-radius: 0.7rem;
   box-shadow: 0 0 10px rgba(255,255,255,0.1);
 }
 .modal-description {
   flex: 1 1 50%;
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.6;
   color: #e0e0e0;
   white-space: pre-wrap;
-  max-height: 500px;
+  max-height: 45%;
   overflow-y: auto;
-  padding-right: 10px;
+  padding-right: 1rem;
 }
 @media screen and (max-width: 768px) {
   .modal-body {
     flex-direction: column;
-    gap: 20px;
+    gap: 1.5rem;
   }
   .modal-img,
   .modal-description {
@@ -411,7 +412,7 @@ body {
 }
 @keyframes backgroundDrift {
     0% { transform: translate(0, 0); }
-    100% { transform: translate(100px, 100px); }
+    100% { transform: translate(8.7rem, 8.7rem ); }
 }
 .certification-grid div {
     display: flex;
@@ -424,9 +425,9 @@ body {
 .certification-card {
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid rgba(0, 229, 255, 0.2);
-    border-radius: 20px;
+    border-radius: 1.3rem;
     box-shadow: 0 0 25px rgba(0, 229, 255, 0.1);
-    width: 300px;
+    width: 18.7rem;
     transition: transform 0.5s ease, box-shadow 0.4s ease;
     transform-style: preserve-3d;
     position: relative;
@@ -434,9 +435,9 @@ body {
 }
 .certification-card img {
     width: 100%;
-    height: 150px;
+    height: 12rem;
     object-fit: cover;
-    border-radius: 20px 20px 0 0;
+    border-radius: 1.3rem 1.3rem 0 0;
     transition: transform 0.4s ease;
 }
 
@@ -445,19 +446,19 @@ body {
     color: #b2ebf2;
     padding: 1rem;
     text-align: center;
-    text-shadow: 0 0 10px rgba(0, 229, 255, 0.1);
+    text-shadow: 0 0 0.7rem rgba(0, 229, 255, 0.1);
 }
 .certification-card:hover {
     transform: scale(1.06) rotateX(5deg) rotateY(3deg);
     box-shadow:
-        0 10px 20px rgba(0, 229, 255, 0.3),
-        0 0 30px rgba(0, 229, 255, 0.15);
+        0 10px 1.3rem rgba(0, 229, 255, 0.3),
+        0 0 1.8rem rgba(0, 229, 255, 0.15);
 }
 .certification-card:hover img {
     transform: scale(1.05);
 }
 .project-container {
-    padding: 80px 20px;
+    padding:  4rem 2rem;
     color: #e0f7fa; 
     position: relative;
     background: radial-gradient(ellipse at center, #0f2027 0%, #1a1a2e 100%);
@@ -474,8 +475,8 @@ body {
 .project-card {
     background: rgba(255, 255, 255, 0.04);
     padding: 2rem;
-    border-radius: 20px;
-    width: 300px; 
+    border-radius: 1.3rem;
+    width: 18rem; 
     box-shadow: 0 10px 25px rgba(0, 255, 255, 0.06);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     position: relative;
@@ -493,13 +494,13 @@ body {
 }
 .project-link {
     display: inline-block;
-    padding: 10px 20px;
+    padding: 0.6rem 1.4rem;
     background: transparent;
     color: #00e5ff; 
     font-weight: 600;
     text-decoration: none;
     border: 2px solid #00e5ff;
-    border-radius: 20px;
+    border-radius: 1.3rem;
     transition: all 0.4s ease;
 }
 .project-link:hover {
@@ -508,21 +509,21 @@ body {
     transform: scale(1.05);
 }
 .contact-container {
-    padding: 50px 20px;
+    padding: 4rem 2rem;
     position: relative;
     z-index: 1;
-     background: radial-gradient(ellipse at center, #0f2027 0%, #1a1a2e 100%);
+    background: radial-gradient(ellipse at center, #0f2027 0%, #1a1a2e 100%);
 }
 .contact-grid {
-    max-width: 500px;
+    max-width: 30rem;
     margin: auto;
     padding: 1.5rem;
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid rgba(0, 229, 255, 0.15);
-    border-radius: 20px;
+    border-radius: 1.3rem;
     backdrop-filter: blur(14px) saturate(180%);
     -webkit-backdrop-filter: blur(14px) saturate(180%);
-    box-shadow: 0 8px 25px rgba(0, 229, 255, 0.07);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 229, 255, 0.07);
     animation: fadeInUp 2s ease;
     color: #e0f7fa;
 }
@@ -533,11 +534,11 @@ body {
 }
 .contact-grid input,
 .contact-grid textarea {
-    padding: 12px 14px;
+    padding: 1rem 1.1rem;
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid rgba(0, 229, 255, 0.1);
     color: #fff;
-    border-radius: 8px;
+    border-radius: 0.8rem;
     outline: none;
     font-size: 1rem;
     transition: border 0.3s ease, box-shadow 0.3s ease;
@@ -549,32 +550,30 @@ body {
     background-color: rgba(255, 255, 255, 0.08);
 }
 .contact-grid button {
-    padding: 12px;
+    padding: 1rem 1.5rem;
     background: linear-gradient(90deg, #00e5ff, #00bcd4);
     color: #000;
     font-weight: bold;
     font-size: 1rem;
     border: none;
-    border-radius: 8px;
+    border-radius: 1.3rem;
     cursor: pointer;
-    box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
-    
+    box-shadow: 0 0 1rem rgba(0, 229, 255, 0.2);
 }
-
 .contact-grid button:hover {
-    background: #06cf21;
+    background: #bec9c0;
     color: #000;
     box-shadow: 0 15px 30px rgba(0, 229, 255, 0.25);
 }
 .scroll-to-top {
     position: fixed;
-    bottom: 30px;
-    right: 30px;
+    bottom: 1.8rem;
+    right: 1.8rem;
     background: linear-gradient(135deg, #00e5ff, #00bcd4);
     color: #000;
     border: none;
-    width: 50px;
-    height: 50px;
+    width: 3rem;
+    height: 3rem;
     border-radius: 50%;
     font-size: 1.6rem;
     font-weight: bold;
